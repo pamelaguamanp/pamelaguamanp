@@ -2,9 +2,8 @@
 
 Skills: JS / HTML / Python/ R
 
-- 🔭 I’m currently working on my PhD thesis about suitability analysis for placing nature-based solutions (NbS) using machine learning algorithms
-- 🌱 working with Python, JS 
-- 🤔 I’m looking for help with GEE  
+- 🔭 I’m currently working on my PhD thesis about suitability analysis for placing nature-based solutions (NbS) using machine learning
+- 🌱 working with Python, R
 - 💬 Ask me about everything related to geospatial technologies 
 
 
